@@ -1,0 +1,6 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Anda bisa menambahkan CSS kustom buatan Anda sendiri di bawah ini */
+body {
+    background-color: #f8f9fa;
+}
